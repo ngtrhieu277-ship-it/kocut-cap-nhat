@@ -1,12 +1,13 @@
 {
-  "so_ban": "1.2.3",
+  "so_ban": "1.2.4",
   "tu_ban": [
-    "1.2.1"
+    "1.2.1",
+    "1.2.3"
   ],
-  "url": "https://github.com/ngtrhieu277-ship-it/kocut-cap-nhat/releases/download/v1.2.3/CAP_NHAT_NHE_KOCUT_v1.2.3.exe",
-  "kich_thuoc": 22651638,
-  "sha256": "A24EC2A59A1F8889F35445411F7F44F96319498C8BAC2B40E6ECB8EC4303B690",
-  "ghi_chu": "KOCUT V1.2.3",
+  "url": "https://github.com/ngtrhieu277-ship-it/kocut-cap-nhat/releases/download/v1.2.4/CAP_NHAT_NHE_KOCUT_v1.2.4.exe",
+  "kich_thuoc": 22671220,
+  "sha256": "405C8547359CBE625DCD8BA940424ACC123F2FA672706A6E02804414F621F8ED",
+  "ghi_chu": "KOCUT V1.2.4",
   "ngay": "2026-12-27",
-  "chu_ky": "SsaGHecrrokNAugClxZhLy07FKKzUILsbl8/7/O/WE4jxEAW/S4ukJbUVEz9hEW9h7qWndjXgfwHSiE6fJR7zdDaIT4GRgyYKRrvYoR7vTSJCTRvF6F2WoeXNg1gt9/SGqL6X3egLEGKAvyI/ZGlKOC4rQzUJ9+8Ddy6IkiPkF4ambx48RZQogZWHYXJTQ/WyRk3xE9wq/GrUKWjs6zph6huNTFv/J18vdKDSNm37XOplXuxOfXTv/tYa/+vTc32DnDmdne5KszCTpddp7KjP7aSj02ffKeVO3LKTfwfqQxtUvHK2TxezJAQv4qCleZrhMpeIh9HzAZ2Q2NRn3680lnvnCouL+2DZYbvMc/omZg6isMZhxcjOJdMudQSCSrinf65M7VrkQNQiYLJXRbQj6d4f1XVNXzatcMFsufkXECtujX8MtOSg3YTo64W2vme3igO0gX+sYX1wNAzxUYHMhfCB3C04Hu/mQgGagNmeoFb86gUWheNuOluJZtbDA4X"
+  "chu_ky": "SvKeu2DjSU+3yvk8ojxMmUaDSO/25rKwWm0/i/nesUuHJ0RyloUGLqICRhKJqM1z8FNW6jQLy7oUsvOEUasTPTb822e65Jhx/mFhL35pLvou8Lf/4koi3jYiGl0dO8uXWUCyKh8Gy+fkXDsL0MUKSKCKuIA5Qn07i9Wif0FmA2e+A9gxuloyIUAHdElPBAv6DTPyfZC8jI4SnUPt+PQYoAjIcML5y4bb58G07VcG9Dp3mWqRlatDHrnwoFKSE6pggYieE4vjdxErbExdLWuR+9yNtqJHckdccbfBtwFVatEg89QybU+F6c+IOkzoFY3CkRQ1BBVsQmQ9eS5BFbdhwAJ383+fJGWC3T+8c07JC0Qszud71L8yixozG5lXUUxAcR2/4aiivuiw8AYW/3vZbF5cBWLuHTG+Ixw/yjuNEkWyx4RmnSJANof6fL6neqangCa9ysPf7bLhtpqGylni7djRPnQBS43+lVrIs/qUOmKSYuyLgwuYUotdkktiaS2q"
 }
